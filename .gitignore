@@ -1,49 +1,42 @@
-# Python
+# Virtual Environment - JANGAN MASUKKAN
+venv/
+env/
+ENV/
+
+# Python cache
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-*.egg-info/
-dist/
-build/
+*.pyc
+*.pyo
+*.pyd
 
-# Virtual Environment
-bin/
-lib/
-lib64/
-include/
-share/
-pyvenv.cfg
+# Data files - Data besar, optional nak include atau tidak
+# Kalau nak include data, komenkan 3 baris di bawah
+data/*.csv
+data/macro_data/
+!data/XAUUSD_M5.csv  # Contoh: kalau nak include file tertentu
 
-# Data files (exclude large datasets)
-*.csv
-data/*.json
-!data/.gitkeep
+# TensorBoard logs
+tensorboard/
+logs/
 
-# Model checkpoints - keep structure but exclude large files
-*.zip
-*.tar.gz
-train/ppo_*.zip
-train/dreamer*/
-train/dreamer_ultimate/
+# Model files - KECUALI nak simpan semua trained models
+ models/  # Nyahkomen baris ini jika TIDAK nak include models
 
-# Logs
-*.log
-training.log
-
-# IDE
+# VS Code
 .vscode/
+*.code-workspace
+
+# PyCharm
 .idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary files
+*.tmp
+*.bak
 *.swp
 *.swo
 *~
-
-# OS
 .DS_Store
-Thumbs.db
-
-# Secrets
-.env
-*.key
-credentials.json
